@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E S S A M | Digital Portfolio</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        
+    </style>
+</head>
+<body>
+
+    <!-- PRELOADER (Kept as ARCHITECT per request) -->
+    <div id="preloader">
+        <div class="loader-text">ARCHITECT</div>
+    </div>
+
+    <!-- CUSTOM CURSOR -->
+    <div class="cursor-dot" id="cursor-dot"></div>
+    <div class="cursor-outline" id="cursor-outline"></div>
+
+    <!-- HEADER -->
+    <header id="header">
+        <div class="logo">E S S A M</div>
+        <nav>
+            <ul>
+                <li><a href="#about" class="hover-target">Manifesto</a></li>
+                <!-- Selected Works Link Removed -->
+                <li><a href="#services" class="hover-target">Expertise</a></li>
+                <li><a href="#contact" class="hover-target">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="subtitle reveal">High-End Web Development</span>
+                <h1 class="display-text reveal">Digital<br>Experiences<br>For The <i style="color: var(--accent-gold);">Elite.</i></h1>
+                <p class="reveal" style="max-width: 500px; margin-bottom: 3rem;">
+                    Blending technical precision with artistic vision. I build bespoke, performance-driven websites for brands that refuse to compromise.
+                </p>
+                <a href="#contact" class="cta-email hover-target reveal" style="font-size: 1.2rem;">Get In Touch</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span style="font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase;">Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ABOUT / MANIFESTO -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <span class="subtitle">The Manifesto</span>
+                    <h2 class="section-title">Code is <br>Modern Art</h2>
+                    <p style="margin-bottom: 1.5rem;">
+                        In an era of templates and mass production, true luxury is rarity. I approach web development not just as engineering, but as digital architecture.
+                    </p>
+                    <p>
+                        Every pixel is calculated. Every interaction is choreographed. I work with discerning clients who understand that their digital presence is the most important reflection of their brand's prestige.
+                    </p>
+                    
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <h4>50+</h4>
+                            <span>Premium Builds</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>100%</h4>
+                            <span>Performance Score</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>12</h4>
+                            <span>Design Awards</span>
+                        </div>
+                        <div class="stat-item">
+                            <h4>Global</h4>
+                            <span>Clientele</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image reveal">
+                    <!-- Abstract architectural image -->
+                    <img src="photo_2026-02-16_16-45-41.jpg" alt="Me">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section id="services">
+        <div class="container">
+            <span class="subtitle reveal">Capabilities</span>
+            <h2 class="section-title reveal">Expertise</h2>
+            
+            <div class="services-grid reveal">
+                <div class="service-item hover-target">
+                    <i class="fas fa-code service-icon"></i>
+                    <h3>Bespoke Development</h3>
+                    <p>Tailor-made code solutions. No drag-and-drop builders. Clean, semantic, and efficient HTML5, CSS3, and JavaScript.</p>
+                    <ul class="service-list">
+                        <li>React / Vue / Angular</li>
+                        <li>Next.js & Server Side Rendering</li>
+                        <li>API Integration</li>
+                    </ul>
+                </div>
+
+                <div class="service-item hover-target">
+                    <i class="fas fa-gem service-icon"></i>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing interfaces that feel as good as they look. Focusing on user behavior, typography, and visual hierarchy.</p>
+                    <ul class="service-list">
+                        <li>Interaction Design</li>
+                        <li>Design Systems</li>
+                        <li>Mobile-First Approach</li>
+                    </ul>
+                </div>
+
+                <div class="service-item hover-target">
+                    <i class="fas fa-bolt service-icon"></i>
+                    <h3>Performance & SEO</h3>
+                    <p>Luxury cannot be slow. Optimizing for core web vitals, accessibility standards, and search engine visibility.</p>
+                    <ul class="service-list">
+                        <li>Core Web Vitals Optimization</li>
+                        <li>Technical SEO Audits</li>
+                        <li>Accessibility (WCAG)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container reveal">
+            <span class="subtitle">Start a Conversation</span>
+            <h2 class="section-title" style="border: none; margin-bottom: 1rem;">Ready to Elevate?</h2>
+            <p style="margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+                Currently accepting new projects for Q4 2023. Let's discuss how we can craft something extraordinary together.
+            </p>
+            
+            <a href="mailto:essamhisham402@gmail.com" class="cta-email hover-target">essamhisham402@gmail.com</a>
+            
+            <div class="contact-details">
+                <a href="#" class="contact-link hover-target">LinkedIn</a>
+                <a href="#" class="contact-link hover-target">Twitter / X</a>
+                <a href="#" class="contact-link hover-target">Instagram</a>
+                <!-- Dribbble Link Removed -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div>&copy; 2023 Essam Portfolio. All rights reserved.</div>
+        <div>Designed with Precision.</div>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="index.js"></script>
+</body>
+</html>
